@@ -54,7 +54,6 @@ extracted_frames/
 The verification output confirms the required class counts and the total
 of 200 images.
 
-![Dataset verification](assets/dataset_verification.webp)
 
 ## Image Preprocessing
 
@@ -64,8 +63,7 @@ of 200 images.
     range expected by the pretrained network.
 -   The dataset contains two classes: `Standing` and `Walking`.
 
-![Dataset preprocessing and batch
-verification](assets/dataset_preprocessing.webp)
+
 
 ## Model Architecture
 
@@ -90,14 +88,11 @@ between `Standing` and `Walking`.
 The model was trained for up to 20 epochs. The best model checkpoint was
 saved based on validation loss.
 
-![Training accuracy](assets/training_accuracy.png)
+![Training accuracy](results/accuracy.png)
 
 ![Training loss](results/loss.png)
 
-Training completed successfully, and the trained model was saved in the
-`models/` directory.
 
-![Training completed](assets/training_completed.png)
 
 ## Model Evaluation
 
@@ -129,9 +124,9 @@ Rows represent actual labels and columns represent predicted labels.
   Standing                     18         2
   Walking                       3        17
 
-![Confusion matrix](assets/confusion_matrix.webp)
+![Confusion matrix](results/confusion_matrix.png)
 
-![Evaluation report](assets/evaluation_report.webp)
+![Evaluation report](results/classification_report.txt)
 
 **Note:** The validation set is small (40 images), so these results are
 an initial evaluation. Performance on new people, camera angles,
@@ -162,7 +157,6 @@ python inference.py
 
 Press **Q** to close the video window.
 
-![Video inference execution](assets/video_inference.webp)
 
 > The inference screenshot documents the execution output. For a
 > complete demonstration, verify that the OpenCV window displays the

@@ -92,7 +92,7 @@ saved based on validation loss.
 
 ![Training accuracy](assets/training_accuracy.png)
 
-![Training loss](assets/training_loss.webp)
+![Training loss](results/loss.png)
 
 Training completed successfully, and the trained model was saved in the
 `models/` directory.

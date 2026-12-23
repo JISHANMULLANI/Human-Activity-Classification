@@ -37,8 +37,7 @@ images for each class.
 The original source data consists of MP4 videos. Frames were extracted
 from the videos and organized into class folders.
 
-![Original Dataset]([assets/model_summary.webp](https://www.kaggle.com/datasets/sharjeelmazhar/human-activity-recognition-video-dataset))
-
+[Original Dataset](assets/model_summary.webp](https://www.kaggle.com/datasets/sharjeelmazhar/human-activity-recognition-video-dataset)
 ### Dataset structure
 
 ``` text

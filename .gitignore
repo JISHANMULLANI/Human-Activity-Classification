@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+
+
+# Environment variables
+.env
+.env.*
+
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dataset videos and extracted images
+dataset/
+extracted_frames/
+
+# Trained models
+models/*.keras
+models/*.h5
+models/*_saved_model/
+
+# Temporary files
+*.tmp
+temp/
+tmp/

@@ -265,7 +265,4 @@ Possible future improvements:
 
 **MD.jishan**
 
-## License
 
-Add a license if you intend to distribute or reuse this project
-publicly.
